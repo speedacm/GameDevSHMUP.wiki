@@ -52,7 +52,7 @@ Done! This is the project you'll open every time no matter which branch you're o
 ![image](https://user-images.githubusercontent.com/69913344/212355079-33ee22fd-a0ba-405b-bacd-2c74c3dfe09a.png)
 
 
-2. Pick your first issue
+### 2. Pick your first issue
 
 On the left side is the ToDo list with a list of issues to work on. Pick an unassigned issue or create a new one by using the 'Add Item' button at the bottom. 
 
@@ -70,7 +70,7 @@ Assign yourself to the issue,  provide a short description and add relevant labe
 
 Click the "Open in a new tab Button".
 
-3. Start Working!
+### 3. Start Working!
 
 From the new tab, under the "Development" subheading, click "Create a branch"
 
@@ -92,7 +92,7 @@ Then, hit the "Push Origin" Button" to send it back to our cloud repository.
 
 ![image](https://user-images.githubusercontent.com/69913344/212369077-99eacd8d-3765-47bd-96d5-80ac55db4f78.png)
 
-4. Create a Pull request
+### 4. Create a Pull request
 
 Navigate back to our [GitHub Site](https://github.com/speedacm/GameDevSHMUP)
 
