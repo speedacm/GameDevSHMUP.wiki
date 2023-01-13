@@ -20,6 +20,7 @@ We'll be using the GitHub desktop for our integration with Godot, so you'll need
 - https://desktop.github.com/
 
 [What is GitHub Desktop?](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop)
+
 [What is Git?](https://www.simplilearn.com/tutorials/git-tutorial/git-vs-github)
 
 ## Working on Your first issue / Enhancement
