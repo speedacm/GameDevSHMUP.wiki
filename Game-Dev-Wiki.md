@@ -20,5 +20,6 @@ We'll be using the GitHub desktop for our integration with Godot, so you'll need
 - https://desktop.github.com/
 
 
-Once you have these downloaded and installed we can get you set up at the next meeting, feel free to DM me with any questions!
+## Working on Your first issue / Enhancement
+
 
