@@ -20,7 +20,7 @@ We'll be using the GitHub desktop for our integration with Godot, so you'll need
 - https://desktop.github.com/
 
 
-3. 
+**FAQ**
 
 Follow [This Guide](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop) For how to clone the game dev repository onto your computer 
 
