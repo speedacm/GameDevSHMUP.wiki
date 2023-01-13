@@ -41,8 +41,7 @@ Click the "Browse" button and find where the repository is stored. (This is most
 
 Once you've found it, open the project.godot file
 
-![[Screenshot 2023-01-13 at 9.32.48 AM.png]]
-
+![image](https://user-images.githubusercontent.com/69913344/212354708-5837fb37-0657-4161-ad3a-4e9c95842d6e.png)
 
 Done! This is the project you'll open every time no matter which branch you're on because it will update alongside your GitHub desktop client.
 
