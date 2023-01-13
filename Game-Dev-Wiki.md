@@ -47,5 +47,62 @@ Done! This is the project you'll open every time no matter which branch you're o
 
 ## Working on Your first issue / Enhancement
 
+1. from our [GitHub repository](https://github.com/speedacm/GameDevSHMUP), navigate to the Projects Tab 
+![[Screenshot 2023-01-13 at 8.20.30 AM.png]]
+
+2. Pick your first issue
+
+On the left side is the ToDo list with a list of issues to work on. Pick an unassigned issue or create a new one by using the 'Add Item' button at the bottom. 
+
+![[Screenshot 2023-01-13 at 8.45.02 AM.png]]
+
+
+Click on the issue, if it's a draft, hit the "convert to issue button". From there, select the GameDevSHMUP repository.
+
+![[Screenshot 2023-01-13 at 8.47.03 AM.png]]
+
+Assign yourself to the issue,  provide a short description and add relevant labels. 
+![[Screenshot 2023-01-13 at 8.50.57 AM.png]]
+
+Click the "Open in a new tab Button".
+
+3. Start Working!
+
+From the new tab, under the "Development" subheading, click "Create a branch"
+
+![[Screenshot 2023-01-13 at 8.52.47 AM.png]]
+
+select the "Open branch with GitHub Desktop" option, then hit create branch.
+
+![[Screenshot 2023-01-13 at 8.54.40 AM.png]]
+
+This should automatically open your GitHub Desktop app with the branch for your issue loaded on. 
+
+Once, you open Godot you'll be on the branch for your issue, so make the changes you need within the engine.
+
+Once you're finished making changes, provide a description for your changes and commit them to the branch
+
+![[Screenshot 2023-01-13 at 9.40.36 AM.png]]
+
+Then, hit the "Push Origin" Button"to send it back to our cloud repository.
+
+![[Screenshot 2023-01-13 at 9.57.07 AM.png]]
+
+4. Create a Pull request
+
+Navigate back to our [GitHub Site](https://github.com/speedacm/GameDevSHMUP)
+
+If you pushed recently, GitHub should recognize this and a yellow box will pop up with a "Compare & Pull Request" button in it. Click on this to move directly to your branch. 
+
+If that is no longer there, Click the "Branches" button and select the branch you were working on.
+
+![[Screenshot 2023-01-13 at 10.03.37 AM.png]]
+
+Provide a description of the changes you made and/or the changes you'd like for us to review, then add me (Devin Ward) or Elijah Spicer as a reviewer.
+
+![[Screenshot 2023-01-13 at 10.09.56 AM.png]]
+
+All done! We'll look over the features and discuss merging, if everything works we'll merge it into the master file and it becomes part of the game!
+
 
 
