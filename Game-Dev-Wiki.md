@@ -28,6 +28,24 @@ Once you've downloaded and installed GitHub Desktop follow [This Guide](https://
 
 [What is Git?](https://www.simplilearn.com/tutorials/git-tutorial/git-vs-github)
 
+## Loading project into Godot
+
+Make sure you've already cloned the repository to GitHub desktop, if you haven't, follow the guide above.
+
+1. Open Godot
+You should land on the project manager. From there, hit the "Import" button. 
+
+![[Screenshot 2023-01-13 at 9.20.17 AM.png]]
+
+Click the "Browse" button and find where the repository is stored. (This is most likely in your documents under GitHub)
+
+Once you've found it, open the project.godot file
+
+![[Screenshot 2023-01-13 at 9.32.48 AM.png]]
+
+
+Done! This is the project you'll open every time no matter which branch you're on because it will update alongside your GitHub desktop client.
+
 ## Working on Your first issue / Enhancement
 
 
