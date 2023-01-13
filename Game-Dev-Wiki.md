@@ -35,7 +35,7 @@ Make sure you've already cloned the repository to GitHub desktop, if you haven't
 1. Open Godot
 You should land on the project manager. From there, hit the "Import" button. 
 
-![[Screenshot 2023-01-13 at 9.20.17 AM.png]]
+![](obsidian://open?vault=SmartTank&file=Screenshot%202023-01-13%20at%209.20.17%20AM.png)
 
 Click the "Browse" button and find where the repository is stored. (This is most likely in your documents under GitHub)
 
