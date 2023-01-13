@@ -19,10 +19,13 @@ We'll be using the GitHub desktop for our integration with Godot, so you'll need
 
 - https://desktop.github.com/
 
+Follow [This Guide](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop) For how to clone the game dev repository onto your computer 
+
 [What is GitHub Desktop?](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop)
 
 [What is Git?](https://www.simplilearn.com/tutorials/git-tutorial/git-vs-github)
 
 ## Working on Your first issue / Enhancement
+
 
 
