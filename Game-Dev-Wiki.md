@@ -3,7 +3,7 @@
 ## ***Quick Setup***
 Welcome to the Speed ACM Game Dev SIG, Here is a quick setup guide for the tools we'll be using this semester:
 
-### **Godot Game Engine**
+**Godot Game Engine**
 
 Download the Godot game engine (Mono Version) with C# support:
 
@@ -13,7 +13,7 @@ Since we're getting the mono version we'll also need the .NET SDK which you can 
 
 - https://dotnet.microsoft.com/en-us/download
 
-### **GitHub**
+**GitHub**
 
 We'll be using the GitHub desktop for our integration with Godot, so you'll need to download that as well:
 
