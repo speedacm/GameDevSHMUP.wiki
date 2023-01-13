@@ -47,7 +47,7 @@ Done! This is the project you'll open every time no matter which branch you're o
 
 ## Working on Your first issue / Enhancement
 
-1. from our [GitHub repository](https://github.com/speedacm/GameDevSHMUP), navigate to the Projects Tab 
+### 1. from our [GitHub repository](https://github.com/speedacm/GameDevSHMUP), navigate to the Projects Tab 
 
 ![image](https://user-images.githubusercontent.com/69913344/212355079-33ee22fd-a0ba-405b-bacd-2c74c3dfe09a.png)
 
