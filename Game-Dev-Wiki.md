@@ -48,21 +48,25 @@ Done! This is the project you'll open every time no matter which branch you're o
 ## Working on Your first issue / Enhancement
 
 1. from our [GitHub repository](https://github.com/speedacm/GameDevSHMUP), navigate to the Projects Tab 
-![[Screenshot 2023-01-13 at 8.20.30 AM.png]]
+
+![image](https://user-images.githubusercontent.com/69913344/212355079-33ee22fd-a0ba-405b-bacd-2c74c3dfe09a.png)
+
 
 2. Pick your first issue
 
 On the left side is the ToDo list with a list of issues to work on. Pick an unassigned issue or create a new one by using the 'Add Item' button at the bottom. 
 
-![[Screenshot 2023-01-13 at 8.45.02 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212355120-04547ef5-657a-4047-b883-123763dda80c.png)
 
 
 Click on the issue, if it's a draft, hit the "convert to issue button". From there, select the GameDevSHMUP repository.
 
-![[Screenshot 2023-01-13 at 8.47.03 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212355193-a786d6c0-9b22-46f6-8c52-c4bedb95ffd9.png)
+
 
 Assign yourself to the issue,  provide a short description and add relevant labels. 
-![[Screenshot 2023-01-13 at 8.50.57 AM.png]]
+
+![image](https://user-images.githubusercontent.com/69913344/212355253-ce3de8d3-f465-4965-8da3-01130131c020.png)
 
 Click the "Open in a new tab Button".
 
@@ -70,11 +74,11 @@ Click the "Open in a new tab Button".
 
 From the new tab, under the "Development" subheading, click "Create a branch"
 
-![[Screenshot 2023-01-13 at 8.52.47 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212368706-379fee87-1f00-4d9f-8d8f-30d3495caa2b.png)
 
 select the "Open branch with GitHub Desktop" option, then hit create branch.
 
-![[Screenshot 2023-01-13 at 8.54.40 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212368933-66cb8da7-3d11-4aca-8289-479e81865d28.png)
 
 This should automatically open your GitHub Desktop app with the branch for your issue loaded on. 
 
@@ -82,11 +86,11 @@ Once, you open Godot you'll be on the branch for your issue, so make the changes
 
 Once you're finished making changes, provide a description for your changes and commit them to the branch
 
-![[Screenshot 2023-01-13 at 9.40.36 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212369006-593646d2-895c-40c4-a1e8-8c65e02b67d2.png)
 
-Then, hit the "Push Origin" Button"to send it back to our cloud repository.
+Then, hit the "Push Origin" Button" to send it back to our cloud repository.
 
-![[Screenshot 2023-01-13 at 9.57.07 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212369077-99eacd8d-3765-47bd-96d5-80ac55db4f78.png)
 
 4. Create a Pull request
 
@@ -96,11 +100,12 @@ If you pushed recently, GitHub should recognize this and a yellow box will pop u
 
 If that is no longer there, Click the "Branches" button and select the branch you were working on.
 
-![[Screenshot 2023-01-13 at 10.03.37 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212369291-5f5f9410-5dee-43cf-81a3-fda37bb8ab16.png)
 
 Provide a description of the changes you made and/or the changes you'd like for us to review, then add me (Devin Ward) or Elijah Spicer as a reviewer.
 
-![[Screenshot 2023-01-13 at 10.09.56 AM.png]]
+![image](https://user-images.githubusercontent.com/69913344/212369452-d3ac1d8d-2f12-4c8a-aadb-0df6fb839ca8.png)
+
 
 All done! We'll look over the features and discuss merging, if everything works we'll merge it into the master file and it becomes part of the game!
 
