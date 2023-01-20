@@ -3,13 +3,13 @@
 PLEASEEE ENTER IT IN CODE NOT GUI PLEASEEEE
 
 
-**0** - 
+**0** - Walls
 
-**1** - Walls
+**1** - Enemy
 
-**2** - Enemy
+**2** - Player
 
-**3** - Player
+**3** - 
 
 
 **31** - 
