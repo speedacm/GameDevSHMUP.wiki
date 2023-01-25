@@ -1,6 +1,7 @@
 ## Collision & Mask Key
 
-Adjust collision layers in the setlayers() function definition in attached scripts, not the GUI. (pretty please)
+Adjust collision layers in the setlayers() function definition in the attached scripts, not the GUI. (pretty please)
+
 
 For Masking vs Layer:
 
