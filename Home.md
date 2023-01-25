@@ -1,6 +1,6 @@
 ## Collision & Mask Key
 
-**Make sure when changing collision layers that you do so in the ready function of the attached script**, not the Godot GUI. The index for the scripts is 0-31, while the GUI will show 1-32. Easy to get confused.
+Adjust collision layers in the setlayers() function definition in attached scripts, not the GUI. (pretty please)
 
 For Masking vs Layer:
 
