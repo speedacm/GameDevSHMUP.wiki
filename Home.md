@@ -5,6 +5,7 @@
 For Masking vs Layer:
 
 > The  Layer tells us "I exist on" the following layer(s)."
+
 > The Mask tells us "I will collide with items that exist on the following layers."
 
 
